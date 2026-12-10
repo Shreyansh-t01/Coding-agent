@@ -193,7 +193,18 @@ def run_agent(user_query,maxIterations = 15):
 
 
 
-run_agent('write a python program to print the diamon shape using * take input from the user for n ')
+if __name__ == '__main__':
+    print('CODING AGENT IS RUNNING : - ')
+    print('what are we gonna make today ?')
+
+    while True :
+        userQuery = input()
+
+        if userQuery:
+            run_agent(userQuery)
+        
+
+
     
 
 
